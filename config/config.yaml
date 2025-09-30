@@ -1,0 +1,53 @@
+# QB Evaluation Configuration
+
+# Model Configuration
+model:
+  detector:
+    type: "yolov8"
+    weights: "yolov8n.pt"
+    confidence_threshold: 0.5
+    iou_threshold: 0.45
+  
+  tracker:
+    type: "deepsort"
+    max_cosine_distance: 0.2
+    nn_budget: 100
+
+# Video Processing
+video:
+  fps: 30
+  target_resolution: [1280, 720]
+  frame_extraction: true
+
+# QB Detection
+qb_detection:
+  formation_analysis: true
+  ball_interaction: true
+  jersey_number_ocr: false
+  snap_position_threshold: 2.0  # yards
+
+# Metrics Calculation
+metrics:
+  ball_placement:
+    accuracy_threshold: 2.0  # yards
+    catchable_zone_radius: 3.0  # yards
+  
+  arm_strength:
+    min_throw_distance: 5.0  # yards
+    max_ball_speed: 60.0  # mph
+  
+  pressure_analysis:
+    pressure_radius: 5.0  # yards
+    pocket_collapse_threshold: 0.7
+
+# API Configuration
+api:
+  host: "0.0.0.0"
+  port: 8000
+  debug: true
+  max_file_size: 100  # MB
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
