@@ -141,10 +141,3 @@ API Response ← Confidence Scoring ← Data Validation ← Post-Processing
 - **Event Detection**: > 85% precision/recall
 - **Overall Metrics**: > 75% accuracy on 3+ key metrics
 
-### Validation Strategy
-1. **Cross-validation** on labeled dataset (80/20 split)
-2. **Human expert validation** on subset of results
-3. **A/B testing** with domain experts
-4. **Edge case analysis** (weather, lighting, camera angles)
-
-## 6. Scalability Considerations
