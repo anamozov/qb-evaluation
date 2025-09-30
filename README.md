@@ -198,24 +198,6 @@ The system calculates the following QB performance metrics:
 6. **YAC Potential**: Yards After Catch potential
 7. **Overall Score**: Weighted combination of all metrics
 
-## Development
-
-### Code Style
-- Follow PEP 8 guidelines
-- Use type hints
-- Document functions and classes
-- Write unit tests for new features
-
-### Testing
-```bash
-pytest tests/
-```
-
-### Linting
-```bash
-flake8 src/
-black src/
-```
 
 ## Data Requirements
 
@@ -224,41 +206,3 @@ black src/
 - **Frame Rate**: 30 FPS recommended
 - **Duration**: Individual plays (typically 5-15 seconds)
 
-## Performance
-
-- **Processing Time**: ~2-5 seconds per play (depending on video length)
-- **Memory Usage**: ~2-4 GB RAM
-- **GPU**: Optional but recommended for faster processing
-- **Scalability**: Supports batch processing and concurrent requests
-
-## Troubleshooting
-
-### Common Issues
-
-1. **Model Loading Errors**: Ensure model weights are available
-2. **Video Processing Errors**: Check video format and file size
-3. **Memory Issues**: Reduce batch size or video resolution
-4. **API Errors**: Check configuration and dependencies
-
-### Logs
-
-Check application logs for detailed error information:
-```bash
-docker-compose logs qb-evaluation
-```
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests
-5. Submit a pull request
-
-## License
-
-[Add your license information here]
-
-## Support
-
-For questions or issues, please contact [your contact information] or create an issue in the repository.
